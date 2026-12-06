@@ -1,4 +1,4 @@
-{% set version = "9.3.4" %}
+{% set version = "15.0.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,10 +9,10 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/rapidoc_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/rapidoc/rapidoc_{{ version }}.tar.gz
-  sha256: 6c90e8181b003cad2c778b9b6ab50648422bceafc3e2ba6f4fd46bd43971fcdb
+  sha256: 681b8d941d1ed6131b7627b15e070dbd31938c5dee9902c7922b405bed1b2aae
 
 build:
-  number: 2
+  number: 0
   noarch: generic
   rpaths:
     - lib/R/lib/
