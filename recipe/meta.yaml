@@ -3,7 +3,7 @@
 
 package:
   name: r-rapidoc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 681b8d941d1ed6131b7627b15e070dbd31938c5dee9902c7922b405bed1b2aae
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
